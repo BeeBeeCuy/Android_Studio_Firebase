@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "12438929988",
+    "firebase_url": "https://pmob8-676ea-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmob8-676ea",
+    "storage_bucket": "pmob8-676ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12438929988:android:facda4669e7e0e83d6f211",
+        "android_client_info": {
+          "package_name": "com.Biby.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTJo3WBIhLy89QXYDIZtmZ-1DbbqkrR24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12438929988:android:464a0a0db9d4ce3ad6f211",
+        "android_client_info": {
+          "package_name": "com.biby.postest8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTJo3WBIhLy89QXYDIZtmZ-1DbbqkrR24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
